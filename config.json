@@ -1,0 +1,12 @@
+{
+  "botName": "FERDI BOT",
+  "prefix": ".",
+  "ownerName": "Ferdi",
+  "ownerNumber": "",
+  "mode": "public",
+  "autoRead": false,
+  "autoTyping": false,
+  "welcome": true,
+  "goodbye": true,
+  "autoReply": true
+}
